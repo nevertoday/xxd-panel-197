@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 197｜Folk-art World Inside a Cage: places the theme of a photo inside a cage, so the cage is at once an object, a frame and a tiny world — people, scenes, objects or symbols are nested within it through shifts of scale, spatial nesting and symbolic substitution. Drawn in a flat, naive, warm new-folk-art hand: simple clear outlines, moderate detail, a few folk motifs, feathers, plants or auspicious objects, and two to four brightened colours from the photo such as warm red, coral, leaf green, lake teal, soft pink and pale gold on cream. The cage stays small in wide deliberate whitespace, with a few quiet words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-197 or asks for a world-in-a-cage, container story or folk-art illustration from a photo.",
-  "short_description": "笼中世界新民艺：把照片的主题装进一只笼子里，用扁平稚拙的新民艺手绘和鲜活配色画出来",
+  "short_description": "彩绘圆鸟笼·民艺扁平手绘·桌面雪景球：把照片的主题装进一只笼子里，用扁平稚拙的新民艺手绘和鲜活配色画出来",
   "zh-CN": {
-    "name": "笼中世界新民艺",
+    "name": "彩绘圆鸟笼·民艺扁平手绘·桌面雪景球",
+    "old_name": "笼中世界新民艺",
+    "open": "鸟笼里不关鸟，装的是一整条雪街、一座花房，或者夏夜的小巷。",
+    "points": [
+      {
+        "title": "电线杆住进花鸟笼",
+        "text": "雪天推车那张，原图是条下雪的街，黄雨衣小孩推车过斑马线。成品把街景和电线杆装进棕色鸟笼。普通路口和花纹鸟笼凑在一块，不搭得很好笑。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "把字面意思演成了真",
+        "text": "走廊抱膝那张，长走廊突然变成了鸟笼，把男子和拉杆箱都装了进去，旁边的英文写着「有些情绪住在里面」。本来抽象的心事，真被鸟笼演成了实物，字和画刚好对上了。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "笼子小，街道大，硬要装进去，这叫「尺度错置」。大东西一进小笼子，看的人就想凑近了找：路灯在哪，门在哪。换个容器也成立，玻璃罐里装下整片海滩，一样让人想看第二眼。",
+    "trick_prompt": "新民艺扁平手绘，把主题场景装进彩绘圆顶鸟笼，笼外点缀花枝，提2到4种原图色，配大面积米白留白与短句。",
+    "when": "带环境气氛的日常照片：雨中的花房、挂着灯笼的小巷，或者桌上的小摆件。",
     "tagline": "把照片的主题装进一只笼子里，用扁平温暖的新民艺手绘画成一个小世界。",
     "look": "原图的主题被装进一只笼子里：人物、场景、器物或象征元素嵌在笼内，笼子既是器物，也是画框，还是一个微缩小世界；大的场景可以缩小后放进去，形成“笼中有世界”的嵌套关系。画法是新民艺感的扁平手绘，造型简洁、稚拙、温暖，轮廓清楚，可以配少量纹样、羽毛、植物或吉祥物件。颜色取照片里 2 到 4 种鲜活的色，提亮后放在米白底上，如暖红、珊瑚橙、草木绿、湖水青、柔粉、浅金黄。笼子尺寸不大，四周大片留白，配几个安静的小字。",
     "traits": ["笼中世界", "容器叙事", "新民艺手绘", "鲜活配色", "大片留白"],
