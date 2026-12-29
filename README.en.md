@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 197｜Folk-art World Inside a Cage
+# XXD Panel 197｜Painted Birdcage · Flat Folk Drawing · Tabletop Snow Globe
 
 **Puts the theme of a photo inside a cage and draws it as a small world in flat, warm folk-art style.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The cage holds no bird. It holds a whole snowy street, a greenhouse, or a lane on a summer night.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A utility pole in a flowered cage"><br><strong>A utility pole in a flowered cage</strong><br>The original photo shows a snowy street and a child in a yellow raincoat pushing a bicycle across a zebra crossing. The finished picture tucks the street and its utility poles inside a brown birdcage. Putting an ordinary street corner inside a floral birdcage makes for an oddly funny pairing.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Taking “inside” literally"><br><strong>Taking “inside” literally</strong><br>In the hallway scene, a long corridor suddenly becomes a birdcage, with the person and their wheeled suitcase inside. The English beside it reads “Some Feelings Live Inside”. The cage gives a private worry a physical form, and the words line up neatly with the picture.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The cage is small, the street is huge, and somehow it all has to fit. That's a “scale mismatch”. Put something big inside a tiny cage and people lean in to look: where's the streetlamp, where's the door? The same idea works with another container. Put a whole beach in a glass jar and people will want a second look.
+
+Copy this line:
+
+> A contemporary folk-art illustration, flat and hand-drawn: place the scene inside a painted domed birdcage, add flowering branches outside the cage, use 2 to 4 colours from the original image, with generous warm off-white space and a short line of text.
+
+**When to use it:** Everyday photos with a sense of place: a greenhouse in the rain, a lane hung with lanterns, or a small ornament on a table.
+
+**Formerly:** Folk-art World Inside a Cage<br>**Keywords:** World in a cage · Container story · New folk art · Lively colour · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 197 prompt.
 
-- **What it looks like:** The theme of your photo is placed inside a cage: people, scenes, objects or symbols are nested within it, so the cage is an object, a frame and a miniature world all at once; a large scene can be shrunk and put inside, creating a world within the cage. It is drawn in flat new-folk-art style, with simple, naive, warm shapes and clear outlines, plus a few folk patterns, feathers, plants or auspicious objects. Two to four lively colours from the photo are brightened and set on cream, such as warm red, coral orange, leaf green, lake teal, soft pink and pale gold. The cage stays fairly small, with wide whitespace around it and a few quiet words.
-- **Keywords:** World in a cage · Container story · New folk art · Lively colour · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
